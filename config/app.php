@@ -55,8 +55,8 @@ return [
     |
     */
 
-    'url' =>  'https://learning-platform-production-fc82.up.railway.app',
-
+    // 'url' =>  'https://learning-platform-production-fc82.up.railway.app',
+    'url' => env('APP_URL', 'http://localhost'),
     'asset_url' => env('ASSET_URL'),
 
     /*

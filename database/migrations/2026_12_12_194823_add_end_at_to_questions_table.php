@@ -10,14 +10,14 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('questions', function (Blueprint $table) {
-            $table->varchar('correct_answer')->nullable()->after('position');
+            $table->string('correct_answer', 225)->nullable()->after('position');
         });
     }
 
     public function down(): void
     {
-        Schema::table('correct_answer', function (Blueprint $table) {
-            $table->dropColumn('end_at');
+        Schema::table('questions', function (Blueprint $table) {
+            $table->dropColumn('correct_answer');
         });
     }
 };
